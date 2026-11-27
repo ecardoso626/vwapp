@@ -1,5 +1,7 @@
 # VW North America authentication feasibility
 
+**November 27, 2026 update.** Upstream now has a community-reported U.S. recovery that depends on proof from a modified physical Android environment. Its current Rust bridge targets macOS. The inherited BuzzKey token exchange remains blocked, and no supported independent iOS or Ryzen-only grant has been demonstrated. The owner observed a QR/mobile handoff in the web portal. The October findings below remain historical evidence. See the [November recovery investigation](VW_AUTH_RECOVERY_NOV2026.md) for source comparisons, provider options and the next read-only check.
+
 Evidence reviewed **2026-10-04**. Scope: public-source/offline investigation; no new account login, token exchange, vehicle API request, deployment or mutation. Production remains at the prior healthy checkpoint with scheduler disabled and its consumed login-attempt marker intact. No automation was created.
 
 ## Decision, including the iOS priority
